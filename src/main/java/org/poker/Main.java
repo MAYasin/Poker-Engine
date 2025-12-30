@@ -17,7 +17,7 @@ public class Main {
         /*
         * Initialize the game and enjoy playing it.
         */
-        PokerGame pokerGame = new PokerGame(shuffler, pokerVariant);
-        pokerGame.play();
+        PokerEngine pokerEngine = new PokerEngine(shuffler, pokerVariant);
+        pokerEngine.play();
     }
 }

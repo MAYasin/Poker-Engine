@@ -9,16 +9,16 @@ import java.util.List;
 import java.util.stream.Collectors;
 
 /**
- * Entry point to play a poker game.
+ * Entry point to play a poker engine.
  * @author muhammad.yasin
  */
 @AllArgsConstructor
-public class PokerGame {
+public class PokerEngine {
     private final Shuffler shuffler;
     private final PokerVariant pokerVariant;
 
     /**
-     * Plays out the poker game and prints the result to the console.
+     * Plays out the poker engine and prints the result to the console.
      */
     public void play() {
         shuffler.shuffle(

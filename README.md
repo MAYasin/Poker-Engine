@@ -39,8 +39,8 @@ The project follows a modular structure to ensure that game rules are decoupled 
 Clone the repository and run the application immediately using the provided shell script:
 
 ```bash
-git clone https://github.com/your-username/PokerGame.git
-cd PokerGame
+git clone https://github.com/MAYasin/Poker-Engine.git
+cd Poker-Engine
 chmod +x run.sh
 ./run.sh
 ```
